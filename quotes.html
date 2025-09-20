@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-witdth, initial-scale=1.0">
+    <title>Quote of the Day</title>
+  </head>
+  <link rel="stylesheet" href="style.css"/>
+  <body>
+  <header>
+    Quotes for todays Success!
+  </header>
+  <h1>Quotes</h1>
+    <p>
+      <script>
+        var Quotes = ["Success is never accidental.", "Success is not a good teacher, failure makes you humble.", "Formula for success: rise early, work hard, strike oil.", "If opportunity doesnt knock, build a door.", "Sometimes a noble failure serves the world as faithfully as a distinguished success."];
+        var yourNumber = prompt("please enter a number from 0 to 4");
+        var index = yourNumber % 5;
+        var remainder = Quotes[index];
+        document.write(remainder);
+      </script>
+    </p>
+    <h2>websites</h2>
+    <p>
+      <script>
+        var websites = ["<a href='https://www.youtube.com/watch?v=dQw4w9WgXcQ&list=RDdQw4w9WgXcQ&start_radio=1'>Youtube Page</a>","<a href='https://www.allaboutbirds.org/guide/American_Crow/overview'>allaboutbirds</a>","<a href='https://www.dallascollege.edu/'>Dallas College</a>"];
+        var webpages = prompt("choose your favorite website. Youtube Page[0], allaboutbirds[1], and Dallas College[2]");
+        //since i cant find anything to correlate i decided to divide by 2 //
+        var index = yourNumber % 2;
+        var webpages = websites [index];
+        document.write(webpages);
+        //this website will not show up in the line of arrays//
+        websites.push("<a href='https://mywebtraining.net/articles/65'>myTraining</a>");
+        websites.shift();
+      </script>
+    </p>
+
+  </body>
+</html>
